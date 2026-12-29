@@ -4,8 +4,8 @@
 
 ## التحميل المباشر (نسخة 32-بت)
 
-حمّل ملف **`DaftarPDF-Win8-32bit.exe`** مباشرة من صفحة الإصدارات:
-[تحميل الإصدار v1.0.0](https://github.com/michaelgrouch16-rgb/daftar-pdf-win8/releases/tag/v1.0.0)
+- **تحميل مباشر لملف البرنامج:** [DaftarPDF-Win8-32bit.exe](https://github.com/michaelgrouch16-rgb/daftar-pdf-win8/raw/main/DaftarPDF-Win8-32bit.exe)
+- **صفحة الملف على GitHub:** [عرض الملف](https://github.com/michaelgrouch16-rgb/daftar-pdf-win8/blob/main/DaftarPDF-Win8-32bit.exe)
 
 ## المميزات
 
@@ -24,5 +24,6 @@
 
 ## ملفات المشروع
 
+- `DaftarPDF-Win8-32bit.exe`: البرنامج المستقل الجاهز للعمل (32-بت — 115 KB).
 - `pdf-notes-win8.html`: نسخة التطبيق الأوفلاين بالكامل (HTML/CSS/JS بدون مكتبات خارجية).
 - `win8-exe/`: الكود المصدري لمشغّل ويندوز (`main.c`, `app.rc`, `app.manifest`, `resource.h`, `make_icon.py`, `app.ico`).
