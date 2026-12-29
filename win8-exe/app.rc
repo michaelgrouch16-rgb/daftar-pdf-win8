@@ -6,8 +6,8 @@ IDR_APP_HTML RCDATA "../pdf-notes-win8.html"
 1 24 "app.manifest"
 
 1 VERSIONINFO
-FILEVERSION 1,0,0,0
-PRODUCTVERSION 1,0,0,0
+FILEVERSION 1,0,1,0
+PRODUCTVERSION 1,0,1,0
 FILEFLAGSMASK 0x3fL
 FILEFLAGS 0x0L
 FILEOS 0x40004L
@@ -20,7 +20,7 @@ BEGIN
     BEGIN
       VALUE "CompanyName",      "Daftar PDF"
       VALUE "FileDescription",  "Daftar PDF - Arabic Notes & PDF Writer (Windows 8)"
-      VALUE "FileVersion",      "1.0.0.0"
+      VALUE "FileVersion",      "1.0.1.0"
       VALUE "InternalName",     "DaftarPDF"
       VALUE "OriginalFilename", "DaftarPDF-Win8.exe"
       VALUE "ProductName",      "Daftar PDF"
